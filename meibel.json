@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0-beta.7",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/meibel-ai/meibelai-cli/releases/download/v0.1.0-beta.7/meibel_Windows_x86_64.zip",
+            "bin": [
+                "meibel.exe"
+            ],
+            "hash": "cc7daaef046f85332fed81838c185c5e0606e7ae0172fb77d5ee628e0c16772d"
+        }
+    },
+    "homepage": "https://github.com/meibel-ai/meibel-cli",
+    "license": "MIT",
+    "description": "CLI for interacting with Meibel AI API"
+}
